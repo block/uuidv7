@@ -18,7 +18,6 @@ jobs:
       with:
         java-version: '21'
         distribution: 'temurin'
-        cache: gradle
 
     - run: ./gradlew publish
       working-directory: java
